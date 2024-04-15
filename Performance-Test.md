@@ -1,6 +1,6 @@
 # MangaSee123 
 
-By following the steps for a performance test, you can gain valuable insights into your website's performance and identify areas to improve loading speed for a better user experience
+By following the steps for a performance test, you can gain valuable insights into your website's performance and identify areas to improve loading speed and accessibility for a better user experience and an insight for progressive enhancement.
 
 For these tests, we have chosen MangaSee123 to take a look at their website and how its built. 
 
