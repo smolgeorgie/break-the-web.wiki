@@ -7,7 +7,7 @@ As you will see when you scroll through the screenshots and their results, it se
 
 By following the steps for a performance test, you can gain valuable insights into your website's performance and identify areas to improve loading speed and accessibility for a better user experience and an insight for progressive enhancement; which is the practice of building a website that functions for all users, with additional features for those with Javascript enabled.
 
-For these tests, we have chosen MangaSee123 to take a look at their website and how its built. 
+For these tests, we have chosen MangaSee123 to take a look at their website and how its running. 
 
 ## Original website
 
