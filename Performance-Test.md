@@ -4,6 +4,12 @@ By following the steps for a performance test, you can gain valuable insights in
 
 For these tests, we have chosen MangaSee123 to take a look at their website and how its built. 
 
+## Original website
+
+![chrome_cEy74rtOyt](https://github.com/smolgeorgie/break-the-web/assets/144005439/e55b80d1-a077-4c71-8bb9-c856174dd615)
+
+![jLjILGOgUV](https://github.com/smolgeorgie/break-the-web/assets/144005439/7061891f-6d08-4a87-8a0a-cd5787b297e5)
+
 ## Desktop Speed test
 
 Done by: Ilona
