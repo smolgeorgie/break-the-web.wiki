@@ -1,3 +1,8 @@
+**Quick summary of the performance tests below:**
+
+As you will see when you scroll through the screenshots and their results, it seems that the website does not run "well". When you take out the images, there is no alt text whatsoever and when you turn off JavaScript, everything is disabled because the website runs on JavaScript for 90%. All content disappears which makes it very inaccessible. As for colorblindness, it's not passing the test as well. `It has an overall result of a poor performance.` 
+
+
 # MangaSee123 
 
 By following the steps for a performance test, you can gain valuable insights into your website's performance and identify areas to improve loading speed and accessibility for a better user experience and an insight for progressive enhancement; which is the practice of building a website that functions for all users, with additional features for those with Javascript enabled.
