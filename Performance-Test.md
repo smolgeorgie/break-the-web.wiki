@@ -39,6 +39,8 @@ Done by: Ilona
 
 Done by: Kaan
 
+![image](https://github.com/smolgeorgie/break-the-web/assets/144005439/b4773db2-747f-480b-a26e-020c1876a97c)
+
 ## Color and Colorblindness
 
 Done by: Anna-Kyra
@@ -82,6 +84,9 @@ Done by: Ilona
 ## Content Add-blockers
 
 Done by: Kaan
+
+![image](https://github.com/smolgeorgie/break-the-web/assets/144005439/8d9b7b0f-4b09-4f9e-a86f-f7a539ef1a07)
+
 
 
 
